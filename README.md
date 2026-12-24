@@ -71,7 +71,7 @@
 
 ## 🎥 Video Link
 
-[▶️ Watch Video](PASTE-YOUR-VIDEO-LINK-HERE)
+[▶️ Watch Video](https://drive.google.com/file/d/1UHB-HEyAyoBheXKSYzvzAA5eREZVPywa/view?usp=sharing)
 
 This Power BI project analyzes the **employee lifecycle**: workforce, attrition and retention, compensation, performance and promotion. It ends with an executive summary that compares departments side by side.
 
